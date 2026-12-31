@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R&amp;R Games | Gator Tower Defense</title>
-<meta name="description" content="R&amp;R Games is the studio behind Gator Tower Defense, a 3D tower defense game for Windows. Place gators, stop the snakes, protect your base.">
+<title>R&amp;R VideoGames | Gator Tower Defense</title>
+<meta name="description" content="R&amp;R VideoGames is the studio behind Gator Tower Defense, a 3D tower defense game for Windows. Place gators, stop the snakes, protect your base.">
 <meta name="theme-color" content="#0b0e0c">
 <meta property="og:type" content="website">
-<meta property="og:title" content="R&amp;R Games | Gator Tower Defense">
+<meta property="og:title" content="R&amp;R VideoGames | Gator Tower Defense">
 <meta property="og:description" content="Place gators, stop the snakes, protect your base. A 3D tower defense game for Windows.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%2373e659'/%3E%3Cg fill='none' stroke='%230d1f0a' stroke-width='5.5' stroke-linejoin='round'%3E%3Cpath d='M9 38V12h7a7 7 0 0 1 0 14H9m7 0 6 12M27 38V12h7a7 7 0 0 1 0 14h-7m7 0 6 12'/%3E%3C/g%3E%3C/svg%3E">
 
@@ -134,7 +134,7 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; }
 /* ---------- Home: the tile board ---------- */
 .board { display: grid; grid-template-columns: repeat(8, 1fr); gap: var(--gap); }
 .intro { grid-column: span 4; grid-row: span 2; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 8px 24px 8px 4px; }
-.intro h1 { font-size: clamp(3.25rem, 8vw, 6.25rem); line-height: .92; letter-spacing: -.045em; white-space: nowrap; }
+.intro h1 { font-size: clamp(2rem, 5.2vw, 4.4rem); line-height: .92; letter-spacing: -.045em; white-space: nowrap; }
 .intro h1 span { color: var(--green); }
 .intro .btn { align-self: flex-start; }
 .intro p { font-size: 1.1875rem; max-width: 34ch; color: var(--muted); }
@@ -250,6 +250,7 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
 /* ---------- Smaller screens ---------- */
 @media (max-width: 900px) {
   .intro { grid-column: 1 / -1; grid-row: auto; padding: 20px 0 14px; }
+  .intro h1 { font-size: min(10.4vw, 5.5rem); }
   .stage { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 4 / 3; }
   .feature, .about-game { grid-template-columns: minmax(0, 1fr); }
   .scene { order: -1; min-height: 0; aspect-ratio: 5 / 4; }
@@ -257,7 +258,7 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
   .scene .croc { width: 56%; }
   .scene .ranger { width: 46%; }
 }
-@media (max-width: 760px) {
+@media (max-width: 880px) {
   .menu { display: grid; }
   .links { display: none; position: absolute; left: 20px; right: 20px; top: calc(100% - 8px); flex-direction: column; padding: 10px; background: var(--tile); border-radius: var(--round); box-shadow: 0 18px 40px rgb(0 0 0 / .6); }
   .links.open { display: flex; animation: drop .22s ease-out; }
@@ -273,7 +274,8 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
   .title svg { width: 64px; height: 64px; }
   .get div { flex-basis: 100%; }
 }
-@media (max-width: 420px) {
+@media (max-width: 510px) {
+  .bar .brand span { display: none; }
   .bar { gap: 6px; }
   .bar .go { padding-inline: 11px; }
   .bar .mark { width: 42px; height: 42px; }
@@ -333,7 +335,7 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
 
 <header class="nav">
   <nav class="wrap bar" aria-label="Main">
-    <a class="brand" href="#home"><svg class="mark" aria-hidden="true"><use href="#rr"/></svg>R&amp;R Games</a>
+    <a class="brand" href="#home" aria-label="R&amp;R VideoGames, home"><svg class="mark" aria-hidden="true"><use href="#rr"/></svg><span>R&amp;R VideoGames</span></a>
     <div class="links" id="links">
       <a href="#game">Our game</a>
       <a href="#screenshots">Screenshots</a>
@@ -353,7 +355,7 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
 <section class="home wrap" id="home">
   <div class="board">
     <div class="intro">
-      <h1>R<span>&amp;</span>R Games</h1>
+      <h1>R<span>&amp;</span>R VideoGames</h1>
       <p>The studio behind Gator Tower Defense, where your towers have teeth.</p>
       <button class="btn go" type="button" data-play><svg aria-hidden="true"><use href="#play"/></svg>Play in your browser</button>
     </div>
@@ -457,13 +459,13 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
   </div>
 </section>
 
-<!-- 6. ABOUT R&R GAMES (add who you are and how you started here) -->
+<!-- 6. ABOUT R&R VIDEOGAMES (add who you are and how you started here) -->
 <section class="wrap" id="about">
   <div class="studio rise">
     <svg class="big" viewBox="0 0 96 96" style="--mark-bg:#0d1f0a;--mark-ink:#73e659" aria-hidden="true"><use href="#rr"/></svg>
     <div>
-      <h2>About R&amp;R Games</h2>
-      <p>R&amp;R Games makes Gator Tower Defense. We build it in the Godot engine and model the characters in Blender, from the ranger to the duck.</p>
+      <h2>About R&amp;R VideoGames</h2>
+      <p>R&amp;R VideoGames makes Gator Tower Defense. We build it in the Godot engine and model the characters in Blender, from the ranger to the duck.</p>
       <p>When we finish an update, we post it on GitHub. The game checks for new versions when you open it, so you don’t have to come back here to stay up to date.</p>
       <a class="btn" href="https://github.com/rivasun14/GatorTowerDefense-Releases/releases">See all releases</a>
     </div>
@@ -475,7 +477,7 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
 <!-- 7. FOOTER -->
 <footer>
   <div class="wrap">
-    <a class="brand" href="#home"><svg class="mark" aria-hidden="true"><use href="#rr"/></svg>R&amp;R Games</a>
+    <a class="brand" href="#home" aria-label="R&amp;R VideoGames, home"><svg class="mark" aria-hidden="true"><use href="#rr"/></svg><span>R&amp;R VideoGames</span></a>
     <ul>
       <li><a href="#game">Our game</a></li>
       <li><a href="#screenshots">Screenshots</a></li>
@@ -483,7 +485,7 @@ footer .legal { flex-basis: 100%; color: var(--muted); font-size: 1rem; }
       <li><a href="#about">About</a></li>
       <li><a data-download href="https://github.com/rivasun14/GatorTowerDefense-Releases/releases/latest">Download for Windows</a></li>
     </ul>
-    <p class="legal">© <span id="year">2026</span> R&amp;R Games. Windows is a trademark of Microsoft.</p>
+    <p class="legal">© <span id="year">2026</span> R&amp;R VideoGames. Windows is a trademark of Microsoft.</p>
   </div>
 </footer>
 
